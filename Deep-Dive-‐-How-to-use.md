@@ -1,3 +1,3 @@
-# Deep Dive (a Manual to understand the code)
+# Deep Dive (a manual to understand the code)
 
 In this series of documents in this Wiki, we explain in detail what each function does, how it operates, what the critical background operations are and how you can customize them to suit your needs. For an exact 1:1 replication, a lot needs to be changed, but reading this Deep Dive should provide you with enough background to be comfortable making your own changes to the code and even (hopefully) making it better in the future. 
