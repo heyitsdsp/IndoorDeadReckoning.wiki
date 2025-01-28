@@ -156,48 +156,7 @@ if(timer)
 ```
 We filter the z axis acceleration of the LSM9DS1 using a low-pass butterworth filter of 4th order with a cut off frequency of 19Hz. This works well to isolate steps. We use this in the inverted pendulum model of the human body to compute the step length using the Weinberg step length estimation function. The formula for this is provided below. 
 
-<math xmlns="http://www.w3.org/1998/Math/MathML" id="mm1" display="block" overflow="linebreak">
-  <mrow>
-    <msub>
-      <mi>L</mi>
-      <mn>1</mn>
-    </msub>
-    <mo>&#x2248;</mo>
-    <mrow>
-      <msub>
-        <mi>K</mi>
-        <mn>1</mn>
-      </msub>
-      <mo>&#xD7;</mo>
-      <mroot>
-        <mrow>
-          <msub>
-            <mi>A</mi>
-            <mrow>
-              <mi>m</mi>
-              <mo>&#x2062;</mo>
-              <mi>a</mi>
-              <mo>&#x2062;</mo>
-              <mi>x</mi>
-            </mrow>
-          </msub>
-          <mo>-</mo>
-          <msub>
-            <mi>A</mi>
-            <mrow>
-              <mi>m</mi>
-              <mo>&#x2062;</mo>
-              <mi>i</mi>
-              <mo>&#x2062;</mo>
-              <mi>n</mi>
-            </mrow>
-          </msub>
-        </mrow>
-        <mn>4</mn>
-      </mroot>
-    </mrow>
-  </mrow>
-</math>
+$\begin{align}L = K\cdot \sqrt[4]{A_{z_{max}} - A_{z_{min}}}\end{align}$
 
 ## Finding the maximum and minimum z-axis accelerations
 ```
