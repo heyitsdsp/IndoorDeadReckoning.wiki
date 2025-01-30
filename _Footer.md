@@ -1,7 +1,7 @@
 <div style="text-align:center">
 <p>
-Made with <span class="heart">❤</span> at ![RWTH Logo](https://banner2.cleanpng.com/20180624/liy/aazkx0oue.webp)
+Made with <span class="heart">❤</span> at
 </p>
 </div>
 
-![RWTH Logo](https://banner2.cleanpng.com/20180624/liy/aazkx0oue.webp)
+![RWTH Logo](https://blog.rwth-aachen.de/elektrotechnik/files/2023/07/Logo_MedIT_RWTH_unten_0500px-1024x127.png)
