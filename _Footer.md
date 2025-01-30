@@ -1,2 +1,3 @@
-<style>.heart{color:#e25555;}</style>
-Made with <span class="heart">♥</span> in Switzerland
+<span>
+    Made with <i class="fa fa-heart pulse"></i> in <a href="#" target="_blank">Cairo 🇪🇬</a>
+</span>
