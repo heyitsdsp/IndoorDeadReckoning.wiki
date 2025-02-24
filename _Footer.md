@@ -4,4 +4,4 @@ Made with <span class="heart">❤</span> at
 </p>
 </div>
 
-![RWTH Logo](https://blog.rwth-aachen.de/elektrotechnik/files/2023/07/Logo_MedIT_RWTH_unten_0500px-1024x127.png)
+![RWTH Logo](https://www.pv1000.de/wp-content/uploads/2023/03/medit_logo.png)
